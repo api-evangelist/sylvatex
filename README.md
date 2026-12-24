@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Sylvatex is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
+Sylvatex (SVX) is a battery materials company developing a precursor-free manufacturing platform for cathode active material (CAM). Its process uses no additional water, domestic inputs and proven equipment to cut cost, capital and carbon in cathode production for EV, grid storage and defense supply chains, and is positioned as FEOC-compliant to strengthen Western battery supply chains. No public API is published.
 
-**Areas:** Company
+**Areas:** Company · Battery Materials · Cathode Active Materials · Energy Storage · Electric Vehicles · Manufacturing · Clean Energy
 
 ## Sylvatex on APIs.io
 
@@ -82,38 +82,52 @@ Authentication, trust centre, and vulnerability disclosure.
 
 - [Sylvatex Domain Security](https://apis.io/security/sylvatex/sylvatex-domain-security/)
 
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Sylvatex Plans Pricing](https://apis.io/plans/sylvatex/sylvatex-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Sylvatex Rate Limits](https://apis.io/rate-limits/sylvatex/sylvatex-rate-limits/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://equityzen.com/company/sylvatex)
+- [Website](https://sylvatex.com)
+- [Terms of service](https://sylvatex.com/terms/)
+- [Privacy policy](https://sylvatex.com/privacy/)
 
 ## API Evangelist rating
 
-**Kin Score 0.4** — minimal · rubric 0.30.0 · scored 2026-12-19
+**Kin Score 8.1** — minimal · rubric 0.30.0 · scored 2026-12-24
 
 | Facet | Score |
 |---|---|
-| Discoverability | 26.8 |
+| Discoverability | 57.1 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 0.0 |
 | Developer ergonomics | 0.0 |
-| Access clarity | 0.0 |
+| Access clarity | 17.0 |
 
-**Agent readiness 3.0** — human-only
+**Agent readiness 2.5** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
 | OpenAPI Examples | — |
-| Rate Limit Signal | — |
+| Rate Limit Signal | documented (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
@@ -132,7 +146,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Markdown Negotiation | na |
 | Unattended Agent Grants | na |
 
-**Regulatory alignment 0.0** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 6.6** — Energy & Utilities
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/sylvatex/](https://apis.io/providers/sylvatex/).
 
